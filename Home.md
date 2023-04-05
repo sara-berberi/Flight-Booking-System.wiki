@@ -1,7 +1,7 @@
 # Week 1
 ## To-do Tasks: 
 * Deciding the Topic 
-* Defining the Users
+* Defining the User Levels
 * Deciding the Template of the webpage
 * Developing the Template further using HTML and CSS
 
