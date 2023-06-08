@@ -1,5 +1,5 @@
 # Week 1
-## To-do Tasks:
+## Tasks:
 During the first week, Sara and John had the following tasks to complete: 
 * Deciding the Topic : Flight Booking System
 * Defining the User Levels : Client, Administrator 
@@ -7,23 +7,23 @@ During the first week, Sara and John had the following tasks to complete:
 * Developing the Template further using HTML and CSS (ongoing)
 
 # Week 2
-## To-Do Tasks: 
+## Tasks:
 * Designing the Database ERD and RS  
  
 # Week 3
-## To-Do Tasks: 
+## Tasks:
 * writing a README file
 * updating the skeleton by a simple booking form  
 * adding a stylesheet
 
 # Week 4
-## To-Do Tasks: 
+## Tasks:
 * adding a navbar to page 
 * adding event listeners with javascript to the navbar
 * updating the erd and rs schema due to changes 
 
 # Week 5
-## To-Do Tasks: 
+## Tasks:
 * setting up the enviroment using XAMPP server
 * Connect to MySQL with PHP in XAMPP 
 * coding the SQL code for the database
